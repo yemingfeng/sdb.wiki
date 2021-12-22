@@ -1,6 +1,6 @@
 有了上面的方案，大概知道了 KV 型存储引擎如何支持数据结构。但这种方式很粗暴，无法通用化。
 
-参考了 [TiKV 的设计](https://pingcap.com/zh/blog/tidb-internal-2) ，SDB 做了一层关系模型到 KV 结构的设计。
+参考了 [TiDB 的设计](https://pingcap.com/zh/blog/tidb-internal-2) ，SDB 做了一层关系模型到 KV 结构的设计。
 
 在 SBD 中，数据由 Collection 和 Row 构造。 其中：
 
