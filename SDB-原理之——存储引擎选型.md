@@ -20,5 +20,5 @@ SDB 需要能够提供高性能读写能力的存储引擎。 单机存储引擎
 综合来看，golangdb、badger、pebble 这三款存储引擎都是很不错的。
 
 为了兼容这三款存储引擎，SDB
-提供了抽象的[接口](https://github.com/yemingfeng/sdb/blob/master/internal/store/engine/interface.go)
+提供了抽象的[接口](https://github.com/yemingfeng/sdb/blob/master/internal/engine/interface.go)
 ，进而适配这三个存储引擎。
